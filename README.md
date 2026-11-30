@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · version 1.1.1
 
-**Read** [TECHNICAL.md](TECHNICAL.md) · **Re-run** `bash reproduce.sh` · **Check** [independent/SPEC.md](independent/SPEC.md)
+**Read** [TECHNICAL.md](TECHNICAL.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** `bash reproduce.sh` · **Check** [independent/SPEC.md](independent/SPEC.md)
 
 ## In plain words
 

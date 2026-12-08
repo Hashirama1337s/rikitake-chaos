@@ -10,44 +10,49 @@ Moki & Julio · 2026 · version 1.1.1
 
 ## In plain words
 
-**The big question.** A planet's magnetic field can flip, north becoming south. In 1958 Tsuneji Rikitake proposed the
+**The question.** A planet's magnetic field can flip, north becoming south. In 1958 Tsuneji Rikitake proposed the
 simplest mechanical model of such flipping: two spinning copper discs, each driving current through the other's coil.
 In simulations its polarity reverses at irregular, apparently random moments. Is that truly chaos?
 
-![The current in the first disc over time, switching sign at irregular moments](figures/rikitake-polarity-flips.svg)
-
-*The current x in the first disc (mu = 1, a = 2; a simulation, not proved). Its sign is the field's polarity, so each crossing of the zero line is a reversal, and the reversals come at irregular moments. The theorem proves that motions with chaotic flip patterns exist, not that this simulated run is one of them.*
-
-**The picture.** A telegraph that can tap out any message. Its alphabet has two letters, "flip" (the next loop of the
+**The analogy.** A telegraph that can tap out any message. Its alphabet has two letters, "flip" (the next loop of the
 motion reverses the polarity) and "keep", and one spelling rule: never two keeps in a row. For every endless message
 spelled this way, a real motion of the dynamo taps it out. Each letter rests on a proved fact about two thin boxes of
 states, one for each letter: one loop stretches each box right across the boxes it may lead to, overhanging both ends.
-**Where the picture breaks.** Nobody taps the key: the starting state fixes the whole message, and the proof shows only
+Where the picture breaks: nobody taps the key. The starting state fixes the whole message, and the proof shows only
 that some starting state taps out each allowed message. The spelling rule limits only the messages these two boxes can
-prove; simulated runs often keep the polarity several loops in a row. And the proof says nothing about most starting
-points, what a typical simulation settles into, or how fast nearby states separate (no Lyapunov exponents).
+prove; simulated runs often keep the polarity several loops in a row.
 
 **The surprise.** One spelling rule makes the messages multiply like the Fibonacci numbers, by the golden ratio (about
-1.618) per loop. That growth is the chaos proved: a topological entropy of at least 0.481 per loop (the natural
-logarithm of 1.618). The box-chaining theorem is Zgliczyński and Gidea's (2004).
+1.618) per loop. That growth is the chaos proved: a topological entropy (the growth rate of the number of different
+messages, on a log scale) of at least 0.481 per loop, the natural logarithm of 1.618. The box-chaining theorem is
+Zgliczyński and Gidea's (2004).
 
-**What was missing.** Since Ito's numerical study of 1980 the model has been called chaotic and used as a stock chaotic
+**What nobody knew.** Since Ito's numerical study of 1980 the model has been called chaotic and used as a stock chaotic
 system in hundreds of papers; its relatives, the Lorenz and Rössler equations, were proved chaotic. As far as our
 searches of 2026-09-27 and 2026-09-29 found, Rikitake's dynamo never was.
 
 **Where we are.** Proved: at three settings of its two numbers (mu, a), (1, 2), (1, 3.75) and (2, 5), the dynamo has
-motions with chaotic flip patterns. Every
-calculation returns a range guaranteed to contain the true value, rounding included; two separately written programs
-check every case and reject a deliberately broken box. Version 1.1 fixed a slip in one bound shared by both programs;
-no result changed. AI-assisted; nothing here is peer reviewed; full limits below.
+motions with chaotic flip patterns. Every calculation returns a range guaranteed to contain the true value, rounding
+included; two separately written programs check every case and reject a deliberately broken box. What went wrong:
+version 1.0 of both programs shared a slip in one bound; it did not bite here, version 1.1 fixed it and reran
+everything, and no result changed. Both programs use the same numerical library, so a bug inside it would affect both.
+Nothing here is peer reviewed; full limits below.
 
 **Why it matters.** A model used for decades on the strength of pictures now has a proof, at three settings, that
 chaotic flip patterns exist in it.
 
-**If you want to build on this.** From `design/`, `python scout_plane.py 1 2 2.5` (numpy, scipy, matplotlib) simulates
-the first proved setting (not part of the proof) and saves `scout_1.0_2.0_2.5.png`: where each loop lands against where
-it started, coloured by whether the polarity flipped. Change the numbers to look elsewhere; where this two-box proof
-stops working is an open door below.
+**Magic-trick line.** Two thin boxes of states and one spelling rule are enough to prove that a pair of spinning discs
+can flip its field in every pattern a telegraph could tap out with "never two keeps in a row".
+
+**Ceiling line.** Three settings only. The proof says nothing about most starting points, what a typical simulation
+settles into, or how fast nearby states separate. If you want to build on this: from `design/`,
+`python scout_plane.py 1 2 2.5` (numpy, scipy, matplotlib) simulates the first proved setting (not part of the proof)
+and saves `scout_1.0_2.0_2.5.png`: where each loop lands against where it started, coloured by whether the polarity
+flipped. Change the numbers to look elsewhere; where this two-box proof stops working is an open door below.
+
+![The current in the first disc over time, switching sign at irregular moments](figures/rikitake-polarity-flips.svg)
+
+*The current x in the first disc (mu = 1, a = 2; a simulation, not proved). Its sign is the field's polarity, so each crossing of the zero line is a reversal, and the reversals come at irregular moments. The theorem proves that motions with chaotic flip patterns exist, not that this simulated run is one of them.*
 
 ## At a glance
 

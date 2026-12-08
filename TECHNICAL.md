@@ -1,4 +1,4 @@
-# Rikitake's dynamo is chaotic: a computer-assisted proof
+# Rikitake's dynamo is chaotic: a certified proof
 
 **Moki & Julio · 2026** · DOI [10.5281/zenodo.23041182](https://doi.org/10.5281/zenodo.23041182)
 
@@ -142,4 +142,4 @@ here.
 ## Licence and citation
 
 Text and results CC-BY-4.0 (`LICENSE`); code MIT (`LICENSE-CODE`). CAPD is used under its own licence and is not
-redistributed. See `CITATION.cff`; cite as Moki & Julio (2026), *Rikitake's two-disc dynamo is chaotic: a computer-assisted proof*, version 1.1.1, Zenodo, doi:10.5281/zenodo.23041182 (concept DOI, resolves to the latest version).
+redistributed. See `CITATION.cff`; cite as Moki & Julio (2026), *Rikitake's two-disc dynamo is chaotic: a certified proof*, version 1.1.1, Zenodo, doi:10.5281/zenodo.23041182 (concept DOI, resolves to the latest version).

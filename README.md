@@ -1,4 +1,4 @@
-# Rikitake's dynamo is chaotic: a computer-assisted proof
+# Rikitake's dynamo is chaotic: a certified proof
 
 **Rikitake's two-disc dynamo, the simplest mechanical model of a planet's magnetic field flipping and called chaotic since 1980, is proved to have chaotic motions at three parameter settings.**
 
@@ -230,7 +230,7 @@ What this work leaves open, and what we noticed along the way but did not follow
 ## How to cite
 
 ```
-Moki & Julio (2026). Rikitake's two-disc dynamo is chaotic - a computer-assisted proof. Version 1.1.1. Zenodo. https://doi.org/10.5281/zenodo.23041182
+Moki & Julio (2026). Rikitake's two-disc dynamo is chaotic - a certified proof. Version 1.1.1. Zenodo. https://doi.org/10.5281/zenodo.23041182
 ```
 
 The DOI always resolves to the newest archived version. Machine-readable: [CITATION.cff](CITATION.cff).
@@ -240,8 +240,8 @@ Release note - v1.1.1: adds Open doors and figures; no change to the certified r
 
 ## Related projects
 
-- [ueda-chaos](https://github.com/Hashirama1337s/ueda-chaos): a computer-assisted proof of chaotic motions in Ueda's forced oscillator
-- [laser-chaos](https://github.com/Hashirama1337s/laser-chaos): a computer-assisted proof of a chaotic set in a loss-modulated laser model
+- [ueda-chaos](https://github.com/Hashirama1337s/ueda-chaos): a proof of chaotic motions in Ueda's forced oscillator
+- [laser-chaos](https://github.com/Hashirama1337s/laser-chaos): a proof of a chaotic set in a loss-modulated laser model
 - All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s)
 
 ---

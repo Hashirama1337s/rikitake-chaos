@@ -2,6 +2,8 @@
 
 **Rikitake's two-disc dynamo, the simplest mechanical model of a planet's magnetic field flipping and called chaotic since 1980, is proved to have chaotic motions at three parameter settings.**
 
+![The flipping dynamo: A 1958 model of a planet's magnetic field flipping back and forth. 3 settings, proved chaotic at each one.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.23041182](brand/doi.svg)](https://doi.org/10.5281/zenodo.23041182) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.1.1

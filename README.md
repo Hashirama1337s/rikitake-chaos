@@ -12,6 +12,25 @@ Moki & Julio · 2026 · version 1.1.1
 
 ## In plain words
 
+**The question.** A planet's magnetic field can flip, north becoming south. In 1958 Tsuneji Rikitake proposed the simplest mechanical model of it: two spinning copper discs, each driving current through the other's coil. In simulations it flips at irregular moments. Is that truly chaos?
+
+**The analogy.** Picture a telegraph with two letters, "flip" and "keep", and one spelling rule: never two keeps in a row. For every endless message spelled this way, some starting state makes the discs tap it out. Nobody presses the key. The start fixes the whole message.
+
+**The surprise.** That one spelling rule makes the messages multiply like the Fibonacci numbers, by about 1.618 per loop. That growth is the chaos we prove.
+
+**What nobody knew.** The model has been called chaotic since 1980 and used in hundreds of papers. As far as our dated searches found, it had never been proved.
+
+**Where we are.** Proved at three settings. Two separately written programs check every case, though they share one numerical library. Version 1.0 had a slip in one bound; it was fixed, everything was re-run, and no result changed. Not yet reviewed by a human expert.
+
+**Why it matters.** A model trusted for decades because of its pictures now has a proof behind it.
+
+**Magic-trick line.** A pair of spinning discs can tap out every message that never says "keep" twice in a row.
+
+**Ceiling line.** Three settings only, and nothing is proved about what a typical run does.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
 **The question.** A planet's magnetic field can flip, north becoming south. In 1958 Tsuneji Rikitake proposed the
 simplest mechanical model of such flipping: two spinning copper discs, each driving current through the other's coil.
 In simulations its polarity reverses at irregular, apparently random moments. Is that truly chaos?
@@ -47,7 +66,11 @@ chaotic flip patterns exist in it.
 can flip its field in every pattern a telegraph could tap out with "never two keeps in a row".
 
 **Ceiling line.** Three settings only. The proof says nothing about most starting points, what a typical simulation
-settles into, or how fast nearby states separate. If you want to build on this: from `design/`,
+settles into, or how fast nearby states separate.
+
+</details>
+
+If you want to build on this: from `design/`,
 `python scout_plane.py 1 2 2.5` (numpy, scipy, matplotlib) simulates the first proved setting (not part of the proof)
 and saves `scout_1.0_2.0_2.5.png`: where each loop lands against where it started, coloured by whether the polarity
 flipped. Change the numbers to look elsewhere; where this two-box proof stops working is an open door below.
